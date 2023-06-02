@@ -60,12 +60,12 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Interface do Usuário](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#interface-do-usuário)  
 - [Design de Áudio](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#design-de-áudio)  
   
-## [Unity Profile](./Unity-Profile)
-- [Profiler - Geral](./Unity-Profile#profiler-geral)  
-- [Profiler - Android](./Unity-Profile#profiler-android)
-- [Como instalar o LogCat?](./Unity-Profile#como-instalar-o-logcat)
-- [Monitorar trechos de código específicos](./Unity-Profile#monitorar-trechos-de-código-específicos)
-- [Categorias do profiler](./Unity-Profile#categorias-do-profiler)  
+## [Unity Profiler](./Unity-Profiler)
+- [Profiler - Geral](./Unity-Profiler#profiler-geral)  
+- [Profiler - Android](./Unity-Profiler#profiler-android)
+- [Como instalar o LogCat?](./Unity-Profiler#como-instalar-o-logcat)
+- [Monitorar trechos de código específicos](./Unity-Profiler#monitorar-trechos-de-código-específicos)
+- [Categorias do profiler](./Unity-Profiler#categorias-do-profiler)  
 
 ## [Unity Responsividade](./Unity-Responsividade)
 - [Por que a responsividade?](./Unity-Responsividade#por-que-a-responsividade)  
