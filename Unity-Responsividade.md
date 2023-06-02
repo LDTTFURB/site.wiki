@@ -1,11 +1,9 @@
 # Por que a responsividade?
 
 Um problema que pode acontecer durante o processo de desenvolvimento de um app é que ao exportar, as diferentes configurações de tela podem trazer comportamentos atípicos como elementos movendo-se para fora da tela, ou sobrepondo-se uns sobre os outros.
-Para isso temos 2 remédios:
+Para isso temos duas soluções:
 - Simulação de dispositivos
 - Modo prévia de resolução
-
-Abaixo está detalhado com mais detalhes cada uma
 
 ## Simulação de dispositivos
 

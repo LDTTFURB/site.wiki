@@ -10,6 +10,5 @@ O ideal para se utilizar é navegar utilizando a barra lateral para ir até o co
 
 ## Outras wikis
 
-- [Criação de textos (CSV/txt/MD) em unity, exportação e leitura:](../../Unity_CSVAndroid) arrumar esse link   
+- [Criação de textos (CSV/txt/MD) em unity, exportação e leitura:](../unity/Unity_CSVAndroid/) 
 - [Profiler do Unity:](/UnityProfile)  
-<!-- - [Packages úteis:]   -->

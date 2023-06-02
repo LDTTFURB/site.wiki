@@ -14,12 +14,12 @@ Seria interessante ler a página [sobre sintaxe de links relativos do GitHub](ht
 
 E a partir daí é só tipar a localização do trecho de código necessário.
 
-[Exemplo real](https://github.com/furbldtt/HOME).
+[Exemplo real](https://github.com/LDTTFURB/site).
 
 Repare que no modo prévia o link pode aparecer quebrado, é necessário fazer o commit (salvar) a página. Código fonte do exemplo acima:  
 
 ```
-[Exemplo real](https://github.com/furbldtt/HOME).
+[Exemplo real](https://github.com/LDTTFURB/site).
 ```
 
 
