@@ -69,7 +69,7 @@ arrumar localização do link e repositorio
 
 [repositório sobre geração de texto](../../../Unity_CSVAndroid)
 
-Há um código modelo do  disponível repositório sobre geração de texto disponível [aqui](https://github.com/furbldtt/HOME/blob/main/UnityProfile/IO_Controladora.cs). Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:
+Há um código modelo do  disponível repositório sobre geração de texto disponível [aqui](https://github.com/LDTTFURB/unity/blob/main/Unity_Profiler/IO_Controladora.cs). Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:
 
 ``06: using Unity.Profiling;`` Inclui a biblioteca que possui as ferramentas necessárias para profilar
 ``14://Logcat:``
