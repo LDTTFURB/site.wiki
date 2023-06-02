@@ -1,7 +1,5 @@
 # Criar uma wiki
 
-> Para propósitos práticos, vou desenvolver uma wiki “primitiva” para [meu repositório de Java swing.](https://github.com/ADalmolin3103/javax/wiki).  
-
 Para criar uma wiki, vá até um repositório e clique em <img src="https://user-images.githubusercontent.com/78660963/173675597-0641c6e0-a778-498b-a774-c15d26041323.png" width = 60 height=auto>
 
 ![image](https://user-images.githubusercontent.com/78660963/173675719-8bfdd621-95e8-4b31-8151-18183f43aba8.png)
@@ -45,5 +43,4 @@ Assim como as outras funcionalidades, para adicionar um rodapé, basta ir até o
 Se em existe um projeto grande, não é produtivo que qualquer um consiga editar a página detalhando os recursos da wiki, com essa visão, é possível alterar o acesso. Por padrão, todos que estão como colaboradores do projeto tem esse poder, então para mudar deve-se dirigir até a página principal do repositório (não da wiki, mas do repositório), e configurar os colaboradores e seus recursos. 
 Para desativar a wiki (digamos, por exemplo, temporariamente para atualização de código), ainda nas configurações do repositório, em geral, encontra-se a opção Wikis, onde se desativada, não será mais mostrada a wiki para o público geral
 **A segunda opção é um perigo, pois caso desmarcado, o poder de edição não será limitado aos colaboradores, ao passo que qualquer um poderá editar a wiki.**
-
-A wiki que fiz para demonstrar estes tópicos está disponível [aqui](https://github.com/ADalmolin3103/javax/wiki).
+    

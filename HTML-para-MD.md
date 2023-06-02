@@ -93,7 +93,7 @@ resolvidos. Para abrir um comentário escreva: `<!-- e para fechar o comentário
 ### Quotes:
 
 Para ler mais sobre citações, seria ideal ler a [página do W3Schools](https://www.w3schools.com/html/html_quotation_elements.asp)
-pois possui algumas nuances, e lá existe um editor de HTML para brincar. No entando abaixo segue um exemplo de 
+pois possui algumas nuances, e lá existe um editor de HTML para brincar. No entanto abaixo segue um exemplo de 
 citação e como fica renderizado:
 
 ```HTML
@@ -118,11 +118,7 @@ HTML is easy to learn - You will enjoy it!
 
 ### Listas:
 
-Listas devem ser abertas e fechadas, e existem 2 tipos OL *(Ordered Lists)*, `<ol></ol>`, onde os itens serão contados 
-com 
-números, e UL *(Unordered Lists)*, `<ul></ul>`,onde os itens serão marcados por pontos. Cada item deverá ser 
-inicializado e 
-finalizado com uma tag `<li>item</li>`. Exemplo de uma lista:
+Listas devem ser abertas e fechadas, e existem 2 tipos OL *(Ordered Lists)*, `<ol></ol>`, onde os itens serão contados com  números, e UL *(Unordered Lists)*, `<ul></ul>`, que tem os itens marcados por pontos. Cada item deverá ser inicializado e finalizado com uma tag `<li>item</li>`. Exemplo de uma lista:
 
 ```HTML
 <h6>Lista mercado:<h6>
@@ -185,7 +181,7 @@ para leitura:
 - [O que é um div no html, pela W3Schools](https://www.w3schools.com/tags/tag_div.asp)
 - [Os diversos atributos do div](https://www.w3schools.com/tags/ref_eventattributes.asp)
 
-No entando o propósito da citação dele é que é por ele que é possível centralizar elementos. é utilizado a [tag align](https://www.geeksforgeeks.org/html-div-align-attribute/)
+No entanto, o propósito da citação dele é que é por ele que é possível centralizar elementos. é utilizado a [tag align](https://www.geeksforgeeks.org/html-div-align-attribute/)
 , com a configuração "center". Da seguinte forma:
 
 `<div align="center"></div>`

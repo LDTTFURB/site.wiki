@@ -10,8 +10,6 @@ Para começar a escrever um texto normal (sem formatação especial, nem uma cat
 
 ## Como salvar?
 
-> Isso será abordado com mais detalhes em "Como funciona o GitHub"  
-
 Este é um bom momento para descrever o processo de “salvar” uma alteração! Tanto para uma wiki, tanto para um README tanto para qualquer arquivo mesmo, o processo para salvar é denominado carinhosamente de “commit”. Após você ter terminado a edição/alteração, desça a página até ver a seguinte opção:  
 
 <img src="https://user-images.githubusercontent.com/78660963/173669387-a8ec9e64-6faf-4f40-b318-2ba6f307e2f6.png" width="500" height=auto>  
@@ -43,7 +41,7 @@ Clicar em um redirecionará diretamente para o trecho desejado.
 
 ## Estilizando o texto
 
-Estilizar o texto pode ser bem útil quando trabalharmos com outros idiomas ou estivermos introduzindo conceitos novos. Para estilizar existe uma série de prefixos e sufixos que devem ser utilizados antes e depois (certamente ksksksks) de um trecho de texto para obter o resultado desejado. Segue a tabela diretamente do GitHub:  
+Estilizar o texto pode ser bem útil quando trabalharmos com outros idiomas ou estivermos introduzindo conceitos novos. Para estilizar existe uma série de prefixos e sufixos que devem ser utilizados antes e depois de um trecho de texto para obter o resultado desejado. Segue a tabela diretamente do GitHub:  
 
 ![image](https://user-images.githubusercontent.com/78660963/173674326-b5733a18-35cd-45d3-9956-7a1dad352ec1.png)
 
@@ -53,18 +51,18 @@ Quase no fim!
 
 Para escrever textos em citação, basta inserir > antes do texto:
 
-<img src="https://user-images.githubusercontent.com/78660963/173674506-efc0b95d-0cbf-4946-ba10-66411f74e6de.png" width="500" height=auto>
+<img src="https://user-images.githubusercontent.com/78660963/173674506-efc0b95d-0cbf-4946-ba10-66411f74e6de.png" width="500" height=auto>  
 
 Se torna:  
 
-<img src="https://user-images.githubusercontent.com/78660963/173674529-3718cbe1-4261-4dc2-abf8-7daa35917751.png" width="170" height=auto>
+<img src="https://user-images.githubusercontent.com/78660963/173674529-3718cbe1-4261-4dc2-abf8-7daa35917751.png" width="170" height=auto>  
 
 Às vezes é importante inserir códigos, para demonstrar métodos, funções, rotinas, chamadas, códigos modelos e assim por diante. Embora seja possível escrever direto com MD (MarkDown) puro, é possível escrever com 3 `seguido da língua de programação que se programa, e após, fechar o bloco:  
 
-<img src="https://user-images.githubusercontent.com/78660963/173674563-be962e3b-a0fa-4517-9f4a-9cf1e0320fb3.png" width="250" height=auto>
+<img src="https://user-images.githubusercontent.com/78660963/173674563-be962e3b-a0fa-4517-9f4a-9cf1e0320fb3.png" width="250" height=auto>  
 
 Se transforma em:  
 
-<img src="https://user-images.githubusercontent.com/78660963/173674611-16fa256a-1d04-4ecd-904f-7da315a25891.png" width="250" height=auto>
+<img src="https://user-images.githubusercontent.com/78660963/173674611-16fa256a-1d04-4ecd-904f-7da315a25891.png" width="250" height=auto>  
 
 Existe mais para se fazer em Markdown, mas isto já é um bom resumo.  
