@@ -71,9 +71,3 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Por que a responsividade?](./Unity-Responsividade#por-que-a-responsividade)  
   - [Simulação de dispositivos](./Unity-Responsividade#simulação-de-dispositivos)  
   - [Resoluções costumizadas](./Unity-Responsividade#resoluções-costumizadas)  
-
-## [Scoreboard Unity Plugin](./Scoreboard-Unity-Plugin#scoreboard-unity-plugin)
-
-## [Google Sheets Unity Plugin](./Google-Sheets-Unity-Plugin)
-
-## [Projeto OdtGame](./Projeto-OdtGame)
