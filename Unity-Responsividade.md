@@ -2,6 +2,7 @@
 
 Um problema que pode acontecer durante o processo de desenvolvimento de um app é que ao exportar, as diferentes configurações de tela podem trazer comportamentos atípicos como elementos movendo-se para fora da tela, ou sobrepondo-se uns sobre os outros.
 Para isso temos duas soluções:
+
 - Simulação de dispositivos
 - Modo prévia de resolução
 
@@ -9,13 +10,14 @@ Para isso temos duas soluções:
 
 Existe um pacote no Unity chamado "Device Simulator" no Unity, que permite que seja emulado uma tela de celular no player (com resolução e limitações físicas, como câmeras). No entanto, até a data que isto está sendo escrito (08/09/22), este pacote está como prévia (incompleto). Então é necessário configurar antes o projeto para receber pacotes em prévia (este processo é necessário pois a premissa é que alguns pacotes em prévia  podem trazer impacto de performance, entre outros fatores)
 
-Para fazer isso, é necessário seguir o seguinte caminho: ``Edit -> Project Settings -> Package Manager``. 
+Para fazer isso, é necessário seguir o seguinte caminho: ``Edit -> Project Settings -> Package Manager``.
 
 ![image](https://user-images.githubusercontent.com/107584167/189195128-c21ae7ee-9217-4a29-b978-cb7b12bc9d18.png)
 
 Segundo o fórum oficial da Unity:  
 Em *(A)* clique em "Enable Preview Packages", algo como "Ativar pacotes em prévia" em português.
 Em *(B)* pode-se ver os pacotes em prévia em uso:
+
   1) Lista de pacotes em uso no escopo definido do projeto
   2) Detalhes da entidade selecionada
 
@@ -38,4 +40,3 @@ E então se preenche com os dados necessários:
 Agora deve ficar disponível a resolução com o nome escolhido e suas características (Tab S4 para o exemplo)
 
 ![image](https://user-images.githubusercontent.com/107584167/189198577-1e0b27dc-0b69-4882-9ae5-bfdaab9c057d.png)
-

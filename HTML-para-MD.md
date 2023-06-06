@@ -1,4 +1,4 @@
-# Como usar HTML básico:
+# Como usar HTML básico
 
 ## O que é?
 
@@ -6,7 +6,7 @@ HTML é um acrônimo para *Hyper Text Markup Language*, e a linguagem padrão de
 funcionalidade, maleabilidade (ele tem mais opções para serem exploradas, como veremos), é possível a inserção de
 trechos de HTML escritos no Markup do GitHub, como imagens, links, contâineres *"`<div>` s"*.
 
-## Sintaxe:
+## Sintaxe
 
 HTML funciona em pedaços de instrução, denominados *elementos*. Geralmente eles começam com `<>` e terminam
 com `</>`, como por exemplo:
@@ -21,9 +21,9 @@ Temos tambêm tags que fecham automaticamente, como:
 
 Não se preocupe com o significado de cada tag. Vou detalhar tudo.
 
-## Elementos úteis:
+## Elementos úteis
 
-### Headers:
+### Headers
 
 Os headers são títulos. Tem a mesma equivalêncas das `#`, tanto que ao tipar
 um header, o git vai mostrar no conteúdo das páginas uma refrência local (que é clicada e o navegador
@@ -35,7 +35,7 @@ bota exatamente em cima dela). Os Headers vão de 1 a 6, e tem a seguinte lógic
 - `...`
 - `<h6> Até o sexto subtítulo</h6>`
 
-### Imagens:
+### Imagens
 
 A tag de imagem é única, o que significa que ela não abre nem fecha, só é citada. A tag é:
 
@@ -62,7 +62,7 @@ resultado:
 <img src="https://user-images.githubusercontent.com/78660963/175105799-e7865b11-05af-4b2c-8850-80c7f34d4f36.png"
 alt="Logo da org do LDTT no GitHub" width="200" height=auto>
 
-### Links:
+### Links
 
 Para inserir links em HTML usamos a tag `<a></a>`. A idéia é configurar o link com coisas como onde abrir (nova aba
 ou a mesma), qual o link. A sintaxe é a que segue:
@@ -90,7 +90,7 @@ resolvidos. Para abrir um comentário escreva: `<!-- e para fechar o comentário
 
 <!--Aqui tem um comentário! HAHA Vc  achou. Agora volta pra janela normal porfa =)-->
 
-### Quotes:
+### Quotes
 
 Para ler mais sobre citações, seria ideal ler a [página do W3Schools](https://www.w3schools.com/html/html_quotation_elements.asp)
 pois possui algumas nuances, e lá existe um editor de HTML para brincar. No entanto abaixo segue um exemplo de 
@@ -187,14 +187,16 @@ No entanto, o propósito da citação dele é que é por ele que é possível ce
 `<div align="center"></div>`
 
 Vou colocar um texto alinhado para demonstrar:
+
 ```HTML
 <div align="center">
 <p>Olha só</p>
 </div>
 ```
-Renderiza: 
+
+Renderiza:
 <div align="center">
 <p>Olha só</p>
 </div>
 
-Extremamente útil para posicionamento de imagens. 
+Extremamente útil para posicionamento de imagens.

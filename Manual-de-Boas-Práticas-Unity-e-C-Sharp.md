@@ -1,6 +1,6 @@
 # Manual de Boas Práticas Unity e C-Sharp
 
-## Resumo 
+## Resumo
 
 Esta página tem como objetivo apresentar padrões de projeto e boas práticas de programação no desenvolvimento de jogos em Unity e C-Sharp. Para cada etapa é mostrado um resumo dessa prática com links de auxílio.  
 
@@ -45,7 +45,7 @@ O padrão de estado é um padrão de projeto de software comportamental que impl
 O Flyweight é um padrão de projeto estrutural que permite que os programas suportem grandes quantidades de objetos, mantendo baixo o consumo de memória. O padrão consegue isso compartilhando partes do estado do objeto entre vários objetos.  
 
 **EN**: [The 6 Design Patterns game devs need?](https://youtu.be/hQE8lQk9ikE?t=1061)  _(17:41)_  
-**PT-BR**: [Designpatterns in Unity - Flyweight 01](https://youtu.be/By579DX9aYc) _(Apenas com legendas)_    
+**PT-BR**: [Designpatterns in Unity - Flyweight 01](https://youtu.be/By579DX9aYc) _(Apenas com legendas)_  
 
 ## Código Fonte
 
@@ -77,7 +77,8 @@ SOLID são cinco princípios da programação orientada a objetos que facilitam 
 
 [Artigo em português](https://medium.com/desenvolvendo-com-paixao/o-que-%C3%A9-solid-o-guia-completo-para-voc%C3%AA-entender-os-5-princ%C3%ADpios-da-poo-2b937b3fc530)  
 
-**EN**:   
+**EN**:
+
 - **Parte 1**: [SOLID Principles in Unity](https://youtu.be/QDldZWvNK_E)  
 - **Parte 2**: [Learn By Example - SOLID Principles in Unity (Part 2)](https://youtu.be/Fs8jy7DHDyc)  
 
@@ -107,7 +108,7 @@ Uma das etapas que rendem bastante trabalho é o gerenciamento dos painéis e po
 
 ## Design de Áudio
 
-### Audio Manager 
+### Audio Manager
 
 Igual Panel Manager usa-se uma maneira de tocar áudios do jogo de um só lugar, sem espalhar referências de áudio em todo código fonte.  
 
@@ -117,4 +118,4 @@ Igual Panel Manager usa-se uma maneira de tocar áudios do jogo de um só lugar,
 
 Indo um pouco na contramão do objetivo desta página, mas o link abaixo apresenta as funcionalidades do Unity para o processo de criação e modificação dos áudios.  
 
-**EN**: [What you NEED to know about game audio as a beginner in 2021! Unity3d](https://youtu.be/B9yxkJuHLek)  
+**EN**: [What you NEED to know about game audio as a beginner in 2021! Unity3d](https://youtu.be/B9yxkJuHLek)

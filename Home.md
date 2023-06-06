@@ -1,4 +1,4 @@
-# Sobre esta wiki:
+# Sobre esta wiki
 
 ## Finalidade
 
