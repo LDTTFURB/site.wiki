@@ -1,13 +1,7 @@
 # O que é Unity?
 
 **Unity** é um motor gratuito para desenvolvimento de _videogames_ 2D e 3D para diversas plataformas. Essa ferramenta, conhecida por ter sido utilizada na produção de jogos como **Cuphead**, **Hollow Knight** e **Ori and the Blind Forest**, possui todas funcionalidades típicas de uma _game engine_, como motor gráfico para renderização de gráficos 2D e 3D, motor de física que simula as interações entre objetos e programação por scripting, que na Unity, é feita através da **linguagem C#**.  
-
-<p align="center">
- <img src="https://uploads-ssl.webflow.com/618d852d383de946ce0e3fa5/621675c05eb08a490b32f9f1_image%2B(1)%20(1).png" />
-</p>
-<p align="center">
-<sub>Interface da Unity</sub>
-</p>
+![Interface da Unity](Unity_Interface.png)  
 
 ## Cursos Udemy
 
