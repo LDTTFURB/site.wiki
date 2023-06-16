@@ -4,7 +4,7 @@
 
 Esta página tem como objetivo apresentar padrões de projeto e boas práticas de programação no desenvolvimento de jogos em Unity e C-Sharp. Para cada etapa é mostrado um resumo dessa prática com links de auxílio.  
 
-Porém já se adianta que os padrões de projeto aplicados em Unity na sua maioria são aplicados usando as funcionalidades da própria Engine. Desta maneira a implementação do padrão é facilitada, porém foge um pouco da sua teoria e consequentemente da sua implementação, se comparado a um sistema genérico usando C-Sharp puro.  
+Porém já se adianta que os padrões de projeto aplicados em Unity na sua maioria são aplicados usando as funcionalidades da própria Engine. Dessa maneira a implementação do padrão é facilitada, porém foge um pouco da sua teoria e consequentemente da sua implementação, se comparado a um sistema genérico usando C-Sharp puro.  
 
 Uma última observação é que no caso do projeto Furbot, todas as referências são tiradas dos vídeos em inglês, pelo fato dos vídeos serem mais completos e a implementação do Furbot ser em inglês.  
 

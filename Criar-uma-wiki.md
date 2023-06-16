@@ -12,7 +12,7 @@ A Wiki, de uma forma diferente do MD tradicional (do README por exemplo), possu�
 
 ![image](https://user-images.githubusercontent.com/78660963/173675776-2d4c1963-125e-445d-85b7-706820d5c721.png)
 
-Após isso você terá uma página inicial para a introdução/resumo do projeto. Repare que o nome da página é Home, e isso é necessário para que esta página seja mostrada ao clicar em “Wiki”, da forma que uma wiki sem home será apresentada como uma lista de páginas. Qualquer página pode ser a home, basta renomear. Para renomear uma página, clique em editar, e depois reescreva o nome da página:
+Após isso você terá uma página inicial para a introdução/resumo do projeto. Repare que o nome da página é Home, e isso é necessário para que essa página seja mostrada ao clicar em “Wiki”, da forma que uma wiki sem home será apresentada como uma lista de páginas. Qualquer página pode ser a home, basta renomear. Para renomear uma página, clique em editar, e depois reescreva o nome da página:
 
 ![image](https://user-images.githubusercontent.com/78660963/173675796-87befc9a-e847-45f7-b70d-cd92a2009f0c.png)
 
