@@ -12,7 +12,7 @@ Para começar a escrever um texto normal (sem formatação especial, nem uma cat
 
 Este é um bom momento para descrever o processo de “salvar” uma alteração! Tanto para uma wiki, tanto para um README tanto para qualquer arquivo mesmo, o processo para salvar é denominado carinhosamente de “commit”. Após você ter terminado a edição/alteração, desça a página até ver a seguinte opção:  
 
-<img src="https://user-images.githubusercontent.com/78660963/173669387-a8ec9e64-6faf-4f40-b318-2ba6f307e2f6.png" width="500" height=auto>  
+![comoSalvar](https://user-images.githubusercontent.com/78660963/173669387-a8ec9e64-6faf-4f40-b318-2ba6f307e2f6.png)
 
 De forma saudável, você deve escrever na caixa maior, o que foi feito do momento da última edição até a sua hora de salvar, coisas como “Adicionada descrição de sprites de X” ou “Atualizei as definições de certo método”. Coisas assim favorecem o trabalho em equipe, e deixam o workflow (condição de trabalho em equipe) mais limpa e objetiva, aumentando a eficiência de um time.  
 
@@ -51,7 +51,7 @@ Quase no fim!
 
 Para escrever textos em citação, basta inserir > antes do texto:
 
-<img src="https://user-images.githubusercontent.com/78660963/173674506-efc0b95d-0cbf-4946-ba10-66411f74e6de.png" width="500" height=auto>  
+![a](https://user-images.githubusercontent.com/78660963/173674506-efc0b95d-0cbf-4946-ba10-66411f74e6de.png)
 
 Se torna:  
 

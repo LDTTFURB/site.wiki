@@ -1,4 +1,4 @@
-## Como fazer referências (links)?
+# Como fazer referências (links)?
 
 Existem 2 formas, que estão formalmente documentadas em:
 
@@ -21,5 +21,3 @@ Repare que no modo prévia o link pode aparecer quebrado, é necessário fazer o
 ```
 [Exemplo real](https://github.com/LDTTFURB/site).
 ```
-
-

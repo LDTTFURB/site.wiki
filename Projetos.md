@@ -72,7 +72,4 @@ janela).
 Repare que eu falei no começo que "Os projetos podem ser criados somente para o usuário". Agora para que fique
 "exposto", linkado, relacionado à um repositório. Para isso, basta seguir estes passos:
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/78660963/175610040-9d6610e1-5824-426c-bd46-de7cc039fc83.png"
-width="500">
-</div>
+![projetoRep](https://user-images.githubusercontent.com/78660963/175610040-9d6610e1-5824-426c-bd46-de7cc039fc83.png)  
