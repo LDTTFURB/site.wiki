@@ -74,7 +74,7 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 ## [Unity Profiler](./Unity-Profiler)  
 
 - [Profiler geral](./Unity-Profiler#profiler-geral)  
-  -[Profiler (Android)](./Unity-Profiler#profiler-android)  
-  -[Como instalar o Logcat?](./Unity-Profiler#como-instalar-o-logcat)  
-  -[Monitorar trechos de código específicos](./Unity-Profiler#monitorar-trechos-de-código-específicos)  
+  - [Profiler (Android)](./Unity-Profiler#profiler-android)  
+  - [Como instalar o Logcat?](./Unity-Profiler#como-instalar-o-logcat)  
+  - [Monitorar trechos de código específicos](./Unity-Profiler#monitorar-trechos-de-código-específicos)  
   - [Categorias do profiler](./Unity-Profiler#categorias-do-profiler)  
