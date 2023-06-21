@@ -64,7 +64,7 @@ Para profilar trechos específicos deve-se ver: <https://docs.unity3d.com/Script
 
 <!--FIXME: explicar conteúdo das linhas de código. Q: Será que não daria para isolar usando #define Debug ? R: Não, a proposta não é isolar o código, até por que se fizermos isso parte do código não seria executada, o que levaria a erros de execução. A proposta é mostrar onde começa a coleta de amostras e onde termina, amostras essas que serão mostradas no profiler. Não se altera fluxo do código nem faz pré processamento, somente sinaliza que tudo que fica entre Profiler.begin() e Profiler.end() deve ser amostrado-->
 
-Há um código modelo disponível do [repositório sobre geração de texto](../../unity/Unity_CSVAndroid) [**disponível aqui**](../../unity/Unity_Profiler/IO_Controladora.cs). Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:
+Há um código modelo disponível do [repositório sobre geração de texto](../../unity/tree/main/Unity_CSVAndroid) [**disponível aqui**](../../unity/blob/main/Unity_Profiler/IO_Controladora.cs). Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:
 
 ``06: using Unity.Profiling;`` Inclui a biblioteca que possui as ferramentas necessárias para profilar
 ``14://Logcat:``  
