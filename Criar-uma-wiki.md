@@ -1,5 +1,13 @@
 # Criar uma wiki
 
+## Prefácio
+
+No GitHub, para todo repositório existe alguma forma de fornecer uma descrição. De fato, 2 métodos distintos: READMEs e Wiki’s. Ambos são muito idênticos no que se diz que ambos funcionam em [markup](Como-escrever-em-MarkDown "markup") e a maneira de estruturar é quase a mesma.
+A diferença chave é que as Wikis suportam mais coisas, múltiplas páginas, rodapés/sidebar e indexação por conteúdo (separado por títulos/categorias). No geral dá para botar que um pequeno texto README.md seria um resumo ou notas sobre o projeto, e uma Wiki, algo focado em como ele funciona e explicar suas nuances afundo.
+Para entender essa tecnologia, antes deve-se entender como escrever em [Markdown](Como-escrever-em-MarkDown "Markdown"), pois é o “fundamento” dessa tecnologia. O resumo abaixo pega as partes chave, mas exclui coisas como inserção de HTML e outros. Para mais, existe nas referências bibliográficas um artigo sobre o Markdown com mais teor de conteúdo.
+
+## Como fazer uma wiki  
+
 Para criar uma wiki, vá até um repositório e clique em <img src="https://user-images.githubusercontent.com/78660963/173675597-0641c6e0-a778-498b-a774-c15d26041323.png" width = 60 height=auto>
 
 ![image](https://user-images.githubusercontent.com/78660963/173675719-8bfdd621-95e8-4b31-8151-18183f43aba8.png)

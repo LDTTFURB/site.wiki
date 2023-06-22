@@ -18,6 +18,4 @@ E a partir daí é só tipar a localização do trecho de código necessário.
 
 Repare que no modo prévia o link pode aparecer quebrado, é necessário fazer o commit (salvar) a página. Código fonte do exemplo acima:  
 
-```
-[Exemplo real](https://github.com/LDTTFURB/site).
-```
+    [Exemplo real](https://github.com/LDTTFURB/site).

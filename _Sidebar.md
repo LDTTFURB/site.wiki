@@ -9,13 +9,9 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Como fazer referências internas e links](./FAQ#como-fazer-referências-links)
 - [Como fazer uma referência da wiki para um repositório local](./FAQ#e-como-fazer-da-wiki-para-um-repositório-local)
 
-## [Como fazer uma wiki? (introdução)](./Como-fazer-uma-wiki)
-
-- [Prefácio](./Como-fazer-uma-wiki#prefácio)
-- [Referências bibliográficas](./Como-fazer-uma-wiki#referências-bibliográficas)
-
 ## [Como criar uma Wiki](./Criar-uma-wiki#criar-uma-wiki)
 
+- [Prefácio](./Criar-uma-wiki#prefácio)
 - [Criar uma wiki](./Criar-uma-wiki#criar-uma-wiki)  
 - [Novas páginas, organização de conteúdo, barra lateral e rodapé](./Criar-uma-wiki#novas-páginas-organização-de-conteúdo-barra-lateral-e-rodapé)  
 - [Configuração de rodapé](./Criar-uma-wiki#rodapé)
