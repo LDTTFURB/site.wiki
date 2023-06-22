@@ -18,10 +18,6 @@ Depois disso, aceite os termos de declaração e vá para a próxima página. As
 
 ![setUpYourApp](https://github.com/LDTTFURB/site_privado/assets/126025055/335d5be8-8a29-4c43-9d9d-cf55ae55a800)  
 
-Vídeo explicando cada um:
-
-<video src="PublishYourUnityGameOnGooglePlayStoreGuide_2023_r%20(online-video-cutter.com).mp4" controls title="Title"></video>
-
 ## Criando a build do app na Unity  
 
 No projeto do seu app na Unity, clique em **File -> Build Settings**:  
