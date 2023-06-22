@@ -64,7 +64,7 @@ Segue um código de exemplo:
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/ae063cdd-c223-4ca7-8806-ae6ff2403c36" width="75%" height=auto>
 
-<img src="https://github.com/LDTTFURB/site/assets/126025055/0c4b39dc-d113-4d45-bcec-70105f562b84">
+<img src="https://github.com/LDTTFURB/site/assets/126025055/be8eaeb7-22ee-4dc6-9d3e-68c6662abb70">
 
 Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:  
 
