@@ -1,5 +1,7 @@
 # Como publicar um app na Google Play Store  
 
+## Conta de desenvolvedor do Play Console  
+
 Antes de iniciar, é necessário ter uma conta Google de desenvolvedor para poder acessar o Google Play Console.
 
 [Clique aqui para ver um passo a passo de como registrar uma conta de desenvolvedor do Google Play](https://support.google.com/googleplay/android-developer/answer/6112435?hl=pt-BR&ref_topic=3450769&sjid=5964308152178289480-SA#zippy=)  
