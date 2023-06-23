@@ -74,3 +74,11 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
   - [Como instalar o Logcat?](./Unity-Profiler#como-instalar-o-logcat)  
   - [Monitorar trechos de código específicos](./Unity-Profiler#monitorar-trechos-de-código-específicos)  
   - [Categorias do profiler](./Unity-Profiler#categorias-do-profiler)  
+
+## [Publicar aplicativo na Play Store (Unity)](./Publicar-aplicativo-na-Play-Store)
+
+- [Como publicar um app na Google Play Store](./Publicar-aplicativo-na-Play-Store#como-publicar-um-app-na-google-play-store)  
+- [Criando o app na Google Play Console](./Publicar-aplicativo-na-Play-Store#criando-o-app-na-google-play-console)
+- [Build do app na Unity](./Publicar-aplicativo-na-Play-Store#criando-a-build-do-app-na-unity)  
+- [Teste interno na Google Play Console](./Publicar-aplicativo-na-Play-Store#upload-para-o-google-play-console-para-teste-interno)  
+- [Publicando o app na Google Play Store](./Publicar-aplicativo-na-Play-Store#publicando-o-app-na-google-play-store)  
