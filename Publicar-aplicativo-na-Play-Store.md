@@ -72,12 +72,12 @@ Para dar upload dos pacotes de seu app, clique em **Releases**, depois em **Crea
 
 ![tresPontinhos](https://github.com/LDTTFURB/site_privado/assets/126025055/c7280665-12de-46dd-9113-7287470095f6)  
 
-Após fazer isso, clique em **Start rollout to Internal Testing** e agora seu aplicativo poderá ser baixado na Play Store pelos seus testadores internos através daquele [link disponível](./Publicar-aplicativo-na-Play-Store-(Unity).md#upload-para-o-google-play-console-para-teste-interno) *(imagem 1)* em How testers join your test.  
+Após fazer isso, clique em **Start rollout to Internal Testing** e agora seu aplicativo poderá ser baixado na Play Store pelos seus testadores internos através daquele [link disponível](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 1)* em How testers join your test.  
 
 ## Publicando o app na Google Play Store  
 
 Para iniciar a produção do seu app, vá até a seção Production, clique em **Country/Region** e selecione os países em que seu aplicativo será publicado.  
 
-Em seguida, clique em **Releases**, depois em **Create new release** e você será redirecionado para uma [interface semelhante](./Publicar-aplicativo-na-Play-Store-(Unity).md#upload-para-o-google-play-console-para-teste-interno) *(imagem 2)* a que foi utilizada no teste interno. Entretanto, como já foi feito o upload dos pacotes do app, clique em **Add from library** e selecione o bundle que será postado.  
+Em seguida, clique em **Releases**, depois em **Create new release** e você será redirecionado para uma [interface semelhante](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 2)* a que foi utilizada no teste interno. Entretanto, como já foi feito o upload dos pacotes do app, clique em **Add from library** e selecione o bundle que será postado.  
 
 Por fim, clique em **Review release** e em **Start rollout to Production**. Agora é necessário esperar a equipe do Google validar o seu aplicativo. Após isso, o app estará imediatamente na Play Store.  
