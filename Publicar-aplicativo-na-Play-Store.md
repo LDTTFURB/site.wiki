@@ -56,7 +56,7 @@ Agora, por fim, clique em Build.
 
 ![image6](https://github.com/LDTTFURB/site_privado/assets/126025055/82350fb0-3c48-48e4-b4c3-ddb8ca7d2005)  
 
-## Upload para o Google Play Console para teste interno  
+## Upload para teste interno  
 
 Antes de publicar o seu aplicativo para produção, é importante distribuir rapidamente os builds para um pequeno grupo de testadores. Assim sendo, volte ao Play Console e clique na parte de **Internal Testing**.  
 

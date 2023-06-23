@@ -80,5 +80,5 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Conta de desenvolvedor do Play Console](./Publicar-aplicativo-na-Play-Store#conta-de-desenvolvedor-do-play-console)  
 - [Criando o app na Google Play Console](./Publicar-aplicativo-na-Play-Store#criando-o-app-na-google-play-console)
 - [Build do app na Unity](./Publicar-aplicativo-na-Play-Store#criando-a-build-do-app-na-unity)  
-- [Teste interno na Google Play Console](./Publicar-aplicativo-na-Play-Store#upload-para-o-google-play-console-para-teste-interno)  
+- [Upload para teste interno](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno)  
 - [Publicando o app na Google Play Store](./Publicar-aplicativo-na-Play-Store#publicando-o-app-na-google-play-store)  
