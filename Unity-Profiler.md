@@ -60,11 +60,7 @@ Se tudo for feito corretamente esta deve ser a tela:
 
 Para profilar trechos específicos deve-se ver: <https://docs.unity3d.com/ScriptReference/Unity.Profiling.ProfilerMarker.html>  
 
-Segue um código de exemplo:
-
-<img src="https://github.com/LDTTFURB/site/assets/126025055/ae063cdd-c223-4ca7-8806-ae6ff2403c36" width="75%" height=auto>
-
-<img src="https://github.com/LDTTFURB/site/assets/126025055/be8eaeb7-22ee-4dc6-9d3e-68c6662abb70">
+[Segue um código de exemplo](./IO_Controladora.cs)
 
 Repare nas linhas: 6, 14, 15, 21, 64 a presença de linhas que dizem respeito ao profiler:  
 
