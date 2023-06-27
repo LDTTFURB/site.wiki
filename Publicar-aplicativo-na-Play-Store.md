@@ -10,42 +10,42 @@ Antes de iniciar, é necessário ter uma conta Google de desenvolvedor para pode
 
 Ao entrar na página inicial do [Play Console](https://play.google.com/console), clique em Create App.  
 
-![criarApp](https://github.com/LDTTFURB/site_privado/assets/126025055/b559a599-891d-4110-b133-a3b9269222c7)  
+![criarApp](https://github.com/LDTTFURB/site/assets/126025055/5d26da61-6d84-4690-8610-844f27e2c2a1)  
 
 Após ter clicado, você será redirecionado para uma página em que são necessárias algumas informações do seu aplicativo.  
 
-![appDetails](https://github.com/LDTTFURB/site_privado/assets/126025055/7320bc0c-33fb-4db7-b1e7-82d0aea676e0)  
+![appDetails](https://github.com/LDTTFURB/site/assets/126025055/d307fca9-cd61-4504-abfc-75ce95e776c7)  
 
 Depois disso, aceite os termos de declaração e vá para a próxima página. Assim, você terá pronto um rascunho do seu app. Para continuar, deve-se informar mais alguns detalhes sobre o seu aplicativo:  
 
-![setUpYourApp](https://github.com/LDTTFURB/site_privado/assets/126025055/335d5be8-8a29-4c43-9d9d-cf55ae55a800)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/9e6929ec-c15c-4b28-8f28-2dcf3d552d0a" width=80% height=auto>
 
 ## Criando a build do app na Unity  
 
 No projeto do seu app na Unity, clique em **File -> Build Settings**:  
 
-![image1](https://github.com/LDTTFURB/site_privado/assets/126025055/4859ebb6-d9b8-4695-a847-48ef8dac0ecf)  
+![image1](https://github.com/LDTTFURB/site/assets/126025055/de558281-db75-426b-8310-bb7def28779d)  
 
 Mude a plataforma selecionada para Android, e então arraste todas as cenas que serão utilizadas no seu aplicativo para a área Scenes In Build:  
 
-![image2](https://github.com/LDTTFURB/site_privado/assets/126025055/5c09bb35-044c-4738-9954-a29b6b781e8d)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/185d5c9b-ab7d-44ae-9bed-ced72b42ceb6" width=80% height=auto>  
 
 Depois disso clique em **Player Settings**:  
 
-![image2(2)](https://github.com/LDTTFURB/site_privado/assets/126025055/874f9546-deb2-4c61-ac8d-a5106acdcd15)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/0f50ddd1-4d7c-426b-9d1c-61b5c6c5e115" width=80% height=auto>  
 
 Após ter clicado, vá para a seção Other Settings e procure pela subseção Configuration. Quando estiver nela, faça as seguintes alterações:  
 
 - Mude *Scripting Backend* de **Mono** para **IL2CPP**  
 - Marque as checkboxes de **ARM65** e **Enable Armv9 Security Features for Arm64**.  
 
-![image3](https://github.com/LDTTFURB/site_privado/assets/126025055/bf5ca341-58b3-448d-9381-a9844ca88baa)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/9813f214-9fd5-4e16-83e2-854a4acc6191" width=80% height=auto>  
 
 Agora mude para a seção de Publishing Settings e clique em **Keystore Manager** para criar uma chave de autenticação, ou se já possuir uma, preencha com o nome e senha.  
 
-![image4](https://github.com/LDTTFURB/site_privado/assets/126025055/5657c08d-a46e-48c9-b4f6-6b965c78ed90)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/d0a76637-820b-4b0a-839c-499a824539f4" width=80% height=auto>  
 
-![image5](https://github.com/LDTTFURB/site_privado/assets/126025055/0a18f65e-2cce-4ff0-9be9-7ee658929394)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/6c111504-dead-4965-8f26-5b3c2156fd0d" width=80% height=auto>  
 
 Após isso volte para o menu de Build Settings e faça estas alterações:  
 
@@ -54,7 +54,7 @@ Após isso volte para o menu de Build Settings e faça estas alterações:
 
 Agora, por fim, clique em Build.  
 
-![image6](https://github.com/LDTTFURB/site_privado/assets/126025055/82350fb0-3c48-48e4-b4c3-ddb8ca7d2005)  
+<img src="https://github.com/LDTTFURB/site/assets/126025055/99aa3e6c-0b05-4478-8a9f-8609e1beeb7d" width=80% height=auto>  
 
 ## Upload para teste interno  
 
@@ -64,13 +64,13 @@ Para definir as pessoas que irão analisar seu app, vá na aba Testers e clique 
 
 Na parte de How testers join your test, um link para que seus testadores possam baixar o seu aplicativo ficará disponível depois que você dar upload nos arquivos.  
 
-![testers](https://github.com/LDTTFURB/site_privado/assets/126025055/4ec6bdab-3c6b-45cb-add6-4bb51135cf7c)  
+![testers](https://github.com/LDTTFURB/site/assets/126025055/8b857d8a-9568-4609-a8b4-e1b64b410545)  
 
 Para dar upload dos pacotes de seu app, clique em **Releases**, depois em **Create new release** e arraste o arquivo *.aab* para a seção App Bundles. Em seguida, clique nos 3 pontinhos que estão do lado direito do arquivo que você acabou de dar upload, a seguir em **Upload native debug symbols(.zip)** e agora arraste o arquivo *.zip* para a janela.  
 
-![appBundles](https://github.com/LDTTFURB/site_privado/assets/126025055/08e1100f-8501-46c9-9699-7efe3e5caf35)  
+![appBundles](https://github.com/LDTTFURB/site/assets/126025055/431e473e-d014-4ca8-8a6e-c8f59fb75001)  
 
-![tresPontinhos](https://github.com/LDTTFURB/site_privado/assets/126025055/c7280665-12de-46dd-9113-7287470095f6)  
+![tresPontinhos](https://github.com/LDTTFURB/site/assets/126025055/60b234de-9e2a-44d8-8c5f-d986492eee79)  
 
 Após fazer isso, clique em **Start rollout to Internal Testing** e agora seu aplicativo poderá ser baixado na Play Store pelos seus testadores internos através daquele [link disponível](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 1)* em How testers join your test.  
 
