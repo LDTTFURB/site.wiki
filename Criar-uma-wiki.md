@@ -28,7 +28,7 @@ Após isso você terá uma página inicial para a introdução/resumo do projeto
 
 O mesmo é válido para editar e reestruturar a página (editar conteúdo, adicionar imagens, links...).
 
-## Novas páginas, organização de conteúdo, barra lateral e rodapé:
+## Novas páginas, organização de conteúdo, barra lateral e rodapé  
 
 Agora, para adicionar outras páginas, só é necessário clicar em adicionar página, ao lado de editar, e adicionar novos conteúdos:
 

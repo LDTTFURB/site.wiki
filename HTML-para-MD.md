@@ -82,19 +82,17 @@ elemento que deseja-se usar como link:
 <a href="link vai aqui" target="_blank"><img src="link" alt="Agora quando clicar na imagem abre o link" width="400" height=auto></a>
 ```
 
-### Comentários:
+### Comentários  
 
-Comentários são trechos de texto que não serão mostrados no editor, como anotações fantasma. Geralmente são 
-adicionadas como instruções ou explicações do que está sendo feito como o que está sendo feito, ou problemas a serem 
-resolvidos. Para abrir um comentário escreva: `<!-- e para fechar o comentário escreva -->`.
+Comentários são trechos de texto que não serão mostrados no editor, como anotações fantasma. Geralmente são
+adicionadas como instruções ou explicações do que está sendo feito como o que está sendo feito, ou problemas a serem resolvidos. Para abrir um comentário escreva: `<!-- e para fechar o comentário escreva -->`.
 
 <!--Aqui tem um comentário! HAHA Vc  achou. Agora volta pra janela normal porfa =)-->
 
 ### Quotes
 
 Para ler mais sobre citações, seria ideal ler a [página do W3Schools](https://www.w3schools.com/html/html_quotation_elements.asp)
-pois possui algumas nuances, e lá existe um editor de HTML para brincar. No entanto abaixo segue um exemplo de 
-citação e como fica renderizado:
+pois possui algumas nuances, e lá existe um editor de HTML para brincar. No entanto abaixo segue um exemplo de citação e como fica renderizado:
 
 ```HTML
 <blockquote cite="https://www.w3schools.com/html/default.asp">
@@ -116,7 +114,7 @@ With HTML you can create your own Website.
 HTML is easy to learn - You will enjoy it!
 </blockquote>
 
-### Listas:
+### Listas  
 
 Listas devem ser abertas e fechadas, e existem 2 tipos OL *(Ordered Lists)*, `<ol></ol>`, onde os itens serão contados com  números, e UL *(Unordered Lists)*, `<ul></ul>`, que tem os itens marcados por pontos. Cada item deverá ser inicializado e finalizado com uma tag `<li>item</li>`. Exemplo de uma lista:
 
@@ -129,7 +127,7 @@ Listas devem ser abertas e fechadas, e existem 2 tipos OL *(Ordered Lists)*, `<o
 </ul>
 ```
 
-### Tabela:
+### Tabela  
 
 Assim como citações, é preferível que seja lido como utilizar [pela página do W3Schools](https://www.w3schools.com/html/html_tables.asp)
 
@@ -173,9 +171,9 @@ Segue aqui um exemplo de cógigo e como ele renderiza:
   </tr>
 </table>
 
-### Divs:
+### Divs  
 
-Divs denominam uma sessão de texto do HTML, por possuir muitos atributos de como configurar, vou citar 2 páginas 
+Divs denominam uma sessão de texto do HTML, por possuir muitos atributos de como configurar, vou citar 2 páginas
 para leitura:
 
 - [O que é um div no html, pela W3Schools](https://www.w3schools.com/tags/tag_div.asp)
