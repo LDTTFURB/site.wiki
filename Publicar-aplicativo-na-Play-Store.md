@@ -37,7 +37,7 @@ Depois disso clique em **Player Settings**:
 Após ter clicado, vá para a seção Other Settings e procure pela subseção Configuration. Quando estiver nela, faça as seguintes alterações:  
 
 - Mude *Scripting Backend* de **Mono** para **IL2CPP**  
-- Marque as checkboxes de **ARM65** e **Enable Armv9 Security Features for Arm64**.  
+- Marque as opções **ARM65** e **Enable Armv9 Security Features for Arm64**.  
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/9813f214-9fd5-4e16-83e2-854a4acc6191" width=80% height=auto>  
 
