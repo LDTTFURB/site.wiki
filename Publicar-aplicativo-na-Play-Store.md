@@ -8,7 +8,7 @@ Antes de iniciar, é necessário ter uma conta Google de desenvolvedor para pode
 
 ## Criando o app na Google Play Console  
 
-Ao entrar na página inicial do [Play Console](https://play.google.com/console), clique em Create App.  
+Ao entrar na página inicial do [Play Console](https://play.google.com/console), aperte em Create App.  
 
 ![criarApp](https://github.com/LDTTFURB/site/assets/126025055/5d26da61-6d84-4690-8610-844f27e2c2a1)  
 
@@ -18,7 +18,7 @@ Após ter clicado, você será redirecionado para uma página em que são necess
 
 Depois disso, aceite os termos de declaração e vá para a próxima página. Assim, você terá pronto um rascunho do seu app. Para continuar, deve-se informar mais alguns detalhes sobre o seu aplicativo:  
 
-<img src="https://github.com/LDTTFURB/site/assets/126025055/9e6929ec-c15c-4b28-8f28-2dcf3d552d0a" width=80% height=auto>
+<img src="https://github.com/LDTTFURB/site/assets/126025055/9e6929ec-c15c-4b28-8f28-2dcf3d552d0a" width=80% height=auto>  
 
 ## Criando a build do app na Unity  
 
@@ -30,7 +30,7 @@ Mude a plataforma selecionada para Android, e então arraste todas as cenas que 
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/185d5c9b-ab7d-44ae-9bed-ced72b42ceb6" width=80% height=auto>  
 
-Depois disso clique em **Player Settings**:  
+Depois disso aperte em **Player Settings**:  
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/0f50ddd1-4d7c-426b-9d1c-61b5c6c5e115" width=80% height=auto>  
 
@@ -41,7 +41,7 @@ Após ter clicado, vá para a seção Other Settings e procure pela subseção C
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/9813f214-9fd5-4e16-83e2-854a4acc6191" width=80% height=auto>  
 
-Agora mude para a seção de Publishing Settings e clique em **Keystore Manager** para criar uma chave de autenticação, ou se já possuir uma, preencha com o nome e senha.  
+Agora mude para a seção de Publishing Settings e aperte em **Keystore Manager** para criar uma chave de autenticação, ou se já possuir uma, preencha com o nome e senha.  
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/d0a76637-820b-4b0a-839c-499a824539f4" width=80% height=auto>  
 
@@ -52,7 +52,7 @@ Após isso volte para o menu de Build Settings e faça estas alterações:
 - Marque a opção **Build App Bundle (Google Play)**  
 - Mude *Create symbols.zip* para **Public**  
 
-Agora, por fim, clique em Build.  
+Agora, por fim, pressione o botão de **Build**.  
 
 <img src="https://github.com/LDTTFURB/site/assets/126025055/99aa3e6c-0b05-4478-8a9f-8609e1beeb7d" width=80% height=auto>  
 
@@ -60,13 +60,13 @@ Agora, por fim, clique em Build.
 
 Antes de publicar o seu aplicativo para produção, é importante distribuir rapidamente os builds para um pequeno grupo de testadores. Assim sendo, volte ao Play Console e clique na parte de **Internal Testing**.  
 
-Para definir as pessoas que irão analisar seu app, vá na aba Testers e clique em **Create email list** e adicione o email de cada membro do seu grupo selecionado.  
+Para definir as pessoas que irão analisar seu app, vá na aba Testers e aperte em **Create email list** e adicione o email de cada membro do seu grupo selecionado.  
 
 Na parte de How testers join your test, um link para que seus testadores possam baixar o seu aplicativo ficará disponível depois que você dar upload nos arquivos.  
 
 ![testers](https://github.com/LDTTFURB/site/assets/126025055/8b857d8a-9568-4609-a8b4-e1b64b410545)  
 
-Para dar upload dos pacotes de seu app, clique em **Releases**, depois em **Create new release** e arraste o arquivo *.aab* para a seção App Bundles. Em seguida, clique nos 3 pontinhos que estão do lado direito do arquivo que você acabou de dar upload, a seguir em **Upload native debug symbols(.zip)** e agora arraste o arquivo *.zip* para a janela.  
+Para dar upload dos pacotes de seu app, clique em **Releases**, depois em **Create new release** e arraste o arquivo *.aab* para a seção App Bundles. Em seguida, aperte nos 3 pontinhos que estão do lado direito do arquivo que você acabou de dar upload, a seguir em **Upload native debug symbols(.zip)** e agora arraste o arquivo *.zip* para a janela.  
 
 ![appBundles](https://github.com/LDTTFURB/site/assets/126025055/431e473e-d014-4ca8-8a6e-c8f59fb75001)  
 
@@ -78,6 +78,6 @@ Após fazer isso, clique em **Start rollout to Internal Testing** e agora seu ap
 
 Para iniciar a produção do seu app, vá até a seção Production, clique em **Country/Region** e selecione os países em que seu aplicativo será publicado.  
 
-Em seguida, clique em **Releases**, depois em **Create new release** e você será redirecionado para uma [interface semelhante](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 2)* a que foi utilizada no teste interno. Entretanto, como já foi feito o upload dos pacotes do app, clique em **Add from library** e selecione o bundle que será postado.  
+Em seguida, aperte em **Releases**, depois em **Create new release** e você será redirecionado para uma [interface semelhante](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 2)* a que foi utilizada no teste interno. Entretanto, como já foi feito o upload dos pacotes do app, aperte em **Add from library** e selecione o bundle que será postado.  
 
 Por fim, clique em **Review release** e em **Start rollout to Production**. Agora é necessário esperar a equipe do Google validar o seu aplicativo. Após isso, o app estará imediatamente na Play Store.  
