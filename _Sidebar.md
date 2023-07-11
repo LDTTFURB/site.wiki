@@ -1,59 +1,58 @@
-# Índice
+# Índice  
 
-Aqui encontra-se um índice de todas as páginas da Wiki até o momento
+Aqui encontra-se um índice de todas as páginas da Wiki até o momento  
 
-## [Home](./Home)
+## [Home](./Home)  
 
-## [FAQ (Frequently Asked Questions)](./FAQ)
+## [FAQ (Frequently Asked Questions)](./FAQ)  
 
-- [Como fazer referências internas e links](./FAQ#como-fazer-referências-links)
-- [Como fazer uma referência da wiki para um repositório local](./FAQ#e-como-fazer-da-wiki-para-um-repositório-local)
+- [Como fazer referências internas e links](./FAQ#como-fazer-referências-links)  
+- [Como fazer uma referência da wiki para um repositório local](./FAQ#e-como-fazer-da-wiki-para-um-repositório-local)  
 
-## [Como criar uma Wiki](./Criar-uma-wiki#criar-uma-wiki)
+## [Como criar uma Wiki](./Criar-uma-wiki#criar-uma-wiki)  
 
-- [Prefácio](./Criar-uma-wiki#prefácio)
+- [Prefácio](./Criar-uma-wiki#prefácio)  
 - [Criar uma wiki](./Criar-uma-wiki#criar-uma-wiki)  
 - [Novas páginas, organização de conteúdo, barra lateral e rodapé](./Criar-uma-wiki#novas-páginas-organização-de-conteúdo-barra-lateral-e-rodapé)  
-- [Configuração de rodapé](./Criar-uma-wiki#rodapé)
-- [Segurança e desativar Wiki](./Criar-uma-wiki#segurança-permissão-de-acesso-e-desativar-wiki)
+- [Configuração de rodapé](./Criar-uma-wiki#rodapé)  
+- [Segurança e desativar Wiki](./Criar-uma-wiki#segurança-permissão-de-acesso-e-desativar-wiki)  
 
-## [Como escrever em MarkDown](./Como-escrever-em-MarkDown)
+## [Como escrever em MarkDown](./Como-escrever-em-MarkDown)  
 
-- [O básico e funcionalidades de texto](./Como-escrever-em-MarkDown#os-básicos-e-funcionalidades-de-texto)
-  - [Texto padrão](./Como-escrever-em-MarkDown#textos-padrão)
-  - [Como salvar (um pouco sobre commits também)](./Como-escrever-em-MarkDown#como-salvar)
-  - [Título e indexação](./Como-escrever-em-MarkDown#títulos-e-indexação)
-  - [Estilizando o texto](./Como-escrever-em-MarkDown#estilizando-o-texto)
-  - [Citações e blocos de código](./Como-escrever-em-MarkDown#citações-e-códigos)
+- [O básico e funcionalidades de texto](./Como-escrever-em-MarkDown#os-básicos-e-funcionalidades-de-texto)  
+  - [Texto padrão](./Como-escrever-em-MarkDown#textos-padrão)  
+  - [Como salvar (um pouco sobre commits também)](./Como-escrever-em-MarkDown#como-salvar)  
+  - [Título e indexação](./Como-escrever-em-MarkDown#títulos-e-indexação)  
+  - [Estilizando o texto](./Como-escrever-em-MarkDown#estilizando-o-texto)  
+  - [Citações e blocos de código](./Como-escrever-em-MarkDown#citações-e-códigos)  
 
-## [Como usar HTML (e aplicar no Markdown)](./HTML-para-MD)
+## [Como usar HTML (e aplicar no Markdown)](./HTML-para-MD)  
 
-- [O que é HTML?](./HTML-para-MD#o-que-é)
-- [Sintaxe](./HTML-para-MD#sintaxe)
-- [Elementos úteis](./HTML-para-MD#elementos-úteis)
-  - [Headers](./HTML-para-MD#headers)
-  - [Imagens](./HTML-para-MD#imagens)
-  - [Links](./HTML-para-MD#links)
-  - [Comentários](./HTML-para-MD#comentários)
-  - [Quotes](./HTML-para-MD#quotes)
-  - [Listas](./HTML-para-MD#listas)
-  - [Tabelas](./HTML-para-MD#tabela)
-  - [Divs](./HTML-para-MD#divs)
+- [O que é HTML?](./HTML-para-MD#o-que-é)  
+- [Sintaxe](./HTML-para-MD#sintaxe)  
+- [Elementos úteis](./HTML-para-MD#elementos-úteis)  
+  - [Headers](./HTML-para-MD#headers)  
+  - [Imagens](./HTML-para-MD#imagens)  
+  - [Links](./HTML-para-MD#links)  
+  - [Comentários](./HTML-para-MD#comentários)  
+  - [Quotes](./HTML-para-MD#quotes)  
+  - [Listas](./HTML-para-MD#listas)  
+  - [Tabelas](./HTML-para-MD#tabela)  
+  - [Divs](./HTML-para-MD#divs)  
 
-## [Projetos](./Projetos)
+## [Projetos](./Projetos)  
 
-- [O que são?](./Projetos#o-que-são)
-- [Como fazer um projeto](./Projetos#como-fazer-um-projeto)
-- [Como criar e atribuir Labels](./Projetos#atribuir-texto-e-criar-labels)
-  - [Funções importantes](./Projetos#funções-importantes)
-- [Colocar projeto em um repositório](./Projetos#colocar-o-projeto-em-um-repositório)
+- [O que são?](./Projetos#o-que-são)  
+- [Como fazer um projeto](./Projetos#como-fazer-um-projeto)  
+- [Como criar e atribuir Labels](./Projetos#atribuir-texto-e-criar-labels)  
+- [Colocar projeto em um repositório](./Projetos#colocar-o-projeto-em-um-repositório)  
 
-## [Unity](./Unity)
+## [Unity](./Unity)  
 
-- [O que é Unity?](./Unity#o-que-é-unity)
-  - [Cursos](./Unity#cursos-udemy)
+- [O que é Unity?](./Unity#o-que-é-unity)  
+  - [Cursos](./Unity#cursos-udemy)  
 
-## [Manual de Boas Práticas Unity e C#](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp)
+## [Manual de Boas Práticas Unity e C#](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp)  
 
 - [Resumo](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#resumo)  
 - [Padrões do Projeto](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#padrões-do-projeto)  
@@ -61,11 +60,11 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Interface do Usuário](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#interface-do-usuário)  
 - [Design de Áudio](./Manual-de-Boas-Pr%C3%A1ticas-Unity-e-C-Sharp#design-de-áudio)  
   
-## [Unity Responsividade](./Unity-Responsividade)
+## [Unity Responsividade](./Unity-Responsividade)  
 
 - [Por que a responsividade?](./Unity-Responsividade#por-que-a-responsividade)  
   - [Simulação de dispositivos](./Unity-Responsividade#simulação-de-dispositivos)  
-  - [Resoluções costumizadas](./Unity-Responsividade#resoluções-costumizadas)
+  - [Resoluções costumizadas](./Unity-Responsividade#resoluções-costumizadas)  
 
 ## [Unity Profiler](./Unity-Profiler)  
 
@@ -75,19 +74,18 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
   - [Monitorar trechos de código específicos](./Unity-Profiler#monitorar-trechos-de-código-específicos)  
   - [Categorias do profiler](./Unity-Profiler#categorias-do-profiler)  
 
-## [Publicar aplicativo na Play Store (Unity)](./Publicar-aplicativo-na-Play-Store)
+## [Publicar aplicativo na Play Store (Unity)](./Publicar-aplicativo-na-Play-Store)  
 
 - [Conta de desenvolvedor do Play Console](./Publicar-aplicativo-na-Play-Store#conta-de-desenvolvedor-do-play-console)  
-- [Criando o app na Google Play Console](./Publicar-aplicativo-na-Play-Store#criando-o-app-na-google-play-console)
+- [Criando o app na Google Play Console](./Publicar-aplicativo-na-Play-Store#criando-o-app-na-google-play-console)  
 - [Build do app na Unity](./Publicar-aplicativo-na-Play-Store#criando-a-build-do-app-na-unity)  
 - [Upload para teste interno](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno)  
 - [Publicando o app na Google Play Store](./Publicar-aplicativo-na-Play-Store#publicando-o-app-na-google-play-store)  
 
-## [Publicar aplicativo na App Store (Unity)](./Publicar-aplicativo-na-App-Store)  
+## [Publicar aplicativo na App Store (Unity)](./Publicar-aplicativo-na-AppStore)  
 
-- [Apple ID e conta de desenvolvedor da App Store](./Publicar-aplicativo-na-AppStore#apple-id-e-conta-de-desenvolvedor-da-app-store)  
-- [Certificados, IDs e Profiles](./Publicar-aplicativo-na-AppStore#certificados-ids-e-profiles)
-- [App na App Store Connect](./Publicar-aplicativo-na-AppStore#criar-app-na-app-store-connect)  
+- [Certificados, IDs e Profiles](./Publicar-aplicativo-na-AppStore#certificados-ids-e-profiles)  
+- [App Store Connect](./Publicar-aplicativo-na-AppStore#criar-app-na-app-store-connect)  
 - [Build e Upload para o App Store Connect](./Publicar-aplicativo-na-AppStore#build-e-upload-para-o-app-store-connect)  
 - [Teste Interno](./Publicar-aplicativo-na-AppStore#configurando-teste-interno)  
 - [Publicando o app na App Store Connect](./Publicar-aplicativo-na-AppStore#publicando-o-app-na-app-store-connect)  
