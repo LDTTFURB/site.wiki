@@ -80,6 +80,7 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Build do app na Unity](./Publicar-aplicativo-na-Play-Store#criando-a-build-do-app-na-unity)  
 - [Upload para teste interno](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno)  
 - [Publicando o app na Google Play Store](./Publicar-aplicativo-na-Play-Store#publicando-o-app-na-google-play-store)  
+- [Possíveis erros da Play Store](./Publicar-aplicativo-na-Play-Store#possíveis-erros-da-playstore)  
 
 ## [Publicar aplicativo na App Store (Unity)](./Publicar-aplicativo-na-AppStore)  
 
@@ -88,4 +89,3 @@ Aqui encontra-se um índice de todas as páginas da Wiki até o momento
 - [Build e Upload para o App Store Connect](./Publicar-aplicativo-na-AppStore#build-e-upload-para-o-app-store-connect)  
 - [Teste Interno](./Publicar-aplicativo-na-AppStore#configurando-teste-interno)  
 - [Publicando o app na App Store Connect](./Publicar-aplicativo-na-AppStore#publicando-o-app-na-app-store-connect)  
-- [Possíveis erros da Play Store](./Publicar-aplicativo-na-Play-Store#possíveis-erros-da-playstore)  
