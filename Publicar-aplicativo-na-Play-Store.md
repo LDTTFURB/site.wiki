@@ -81,3 +81,13 @@ Para iniciar a produção do seu app, vá até a seção Production, clique em *
 Em seguida, aperte em **Releases**, depois em **Create new release** e você será redirecionado para uma [interface semelhante](./Publicar-aplicativo-na-Play-Store#upload-para-teste-interno) *(imagem 2)* a que foi utilizada no teste interno. Entretanto, como já foi feito o upload dos pacotes do app, aperte em **Add from library** e selecione o bundle que será postado.  
 
 Por fim, clique em **Review release** e em **Start rollout to Production**. Agora é necessário esperar a equipe do Google validar o seu aplicativo. Após isso, o app estará imediatamente na Play Store.  
+
+
+## Possíveis Erros da PlayStore
+ A playstore testa os jogos antes deles irem para a loja e muitas vezes eles acham rejeitam o aplicativo por causa de algum erro no programa
+
+# Issue found: Violation of Broken Functionality policy
+
+![image](https://github.com/LDTTFURB/site/assets/83525918/bc1f61dc-faa0-41cb-bd87-55fddeebddde)
+
+Este erro pode ocorrer quando algum botão não esteja funcionando, ou algum componente do jogo não esteja responsivo, normalmente eles mandam uma foto do componente pelo e-mail.
