@@ -84,7 +84,7 @@ Por fim, clique em **Review release** e em **Start rollout to Production**. Agor
 
 
 ## Possíveis Erros da PlayStore
- A playstore testa os jogos antes deles irem para a loja e muitas vezes eles acham rejeitam o aplicativo por causa de algum erro no programa
+ A playstore testa os jogos antes deles irem para a loja e muitas vezes eles acham rejeitam o aplicativo por causa de algum erro no programa, caso isso ocorra eles mandam pelo e-mail qual erro ocorreu detalhadamente. Alguns erros encontrados:
 
 # Issue found: Violation of Broken Functionality policy
 
