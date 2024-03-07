@@ -106,7 +106,8 @@ Erro de politica de privacidade inválida, o link da política de privacidade qu
 Precisa colocar o link em dois lugares diferentes o primeiro é no próprio Google Play Console siga a imagem: 
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/4feed284-b215-46b5-b3b4-9f442dabe96c)
-![image](https://github.com/LDTTFURB/site/assets/83525918/7d23ec67-d059-4608-8b2a-b8a25297594f)
+
+Depois precisa inserir algum botão dentro do jogo se possível em algum menu ou lugar fácil de ver, comando na unity para abrir links: Application.OpenURL("https://ldttfurb.github.io/site/temoCondicoesUso");
 
 
 
