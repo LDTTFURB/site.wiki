@@ -99,8 +99,14 @@ Ocorre quando eles detectam que alguma coisa mencionada tanto na descrição com
 
 
 #Issue found: Invalid privacy policy
-Erro de politica de privacidade inválida, tem que colocar o link da política de privacidade que atualmente é https://ldttfurb.github.io/site/temoCondicoesUso
+Erro de politica de privacidade inválida, o link da política de privacidade que atualmente é https://ldttfurb.github.io/site/temoCondicoesUso.
+
 ![image](https://github.com/LDTTFURB/site/assets/83525918/7f73d2ea-2e60-4ca8-8305-3859de5a9bad)
 
-Atualmente o link é este : 
+Precisa colocar o link em dois lugares diferentes o primeiro é no próprio Google Play Console siga a imagem: 
+
+![image](https://github.com/LDTTFURB/site/assets/83525918/4feed284-b215-46b5-b3b4-9f442dabe96c)
+![image](https://github.com/LDTTFURB/site/assets/83525918/7d23ec67-d059-4608-8b2a-b8a25297594f)
+
+
 
