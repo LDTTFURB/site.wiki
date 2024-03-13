@@ -112,7 +112,7 @@ Depois precisa inserir algum botão dentro do jogo se possível em algum menu ou
 
 
 ## Issue found: Metadata
-Ocorre quando eles julgam que a descrição do jogo, ícone ou fotos não estão 100% de acordo com o jogo final. Para resolver coloque se possível o máximo de fotos que mostram tudo do jogo/app, na descrição fale exatamente tudo que tem na versão sendo postada evite colocar coisa a mais e não deixe o texto muito abrangente, eles também podem falar que o ícone ou titulo são propagandas ou algum tipo de informação falsa, porém o que eles mais veem é se a descrição bate com o jogo e se está bem detalhada.
+Ocorre quando eles a descrição do jogo, ícone ou fotos não estão 100% de acordo com o jogo final. Para resolver coloque se possível o máximo de fotos que mostram tudo do jogo/app, na descrição fale exatamente tudo que tem na versão sendo postada evite colocar coisa a mais e não deixe o texto muito abrangente, eles também podem falar que o ícone ou titulo são propagandas ou algum tipo de informação falsa, porém o que eles mais veem é se a descrição bate com o jogo e se está bem detalhada.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/02ba989f-fd39-4cc4-86b8-c83f41013141)
 
