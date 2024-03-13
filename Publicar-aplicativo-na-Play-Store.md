@@ -83,23 +83,23 @@ Em seguida, aperte em **Releases**, depois em **Create new release** e você ser
 Por fim, clique em **Review release** e em **Start rollout to Production**. Agora é necessário esperar a equipe do Google validar o seu aplicativo. Após isso, o app estará imediatamente na Play Store.  
 
 
-## Possíveis Erros da PlayStore
+# Possíveis Erros da PlayStore
  A playstore testa os jogos antes deles irem para a loja e muitas vezes eles acham rejeitam o aplicativo por causa de algum erro no programa, caso isso ocorra eles mandam pelo e-mail qual erro ocorreu detalhadamente. Alguns erros encontrados:
 
-# Issue found: Violation of Broken Functionality policy.
+## Issue found: Violation of Broken Functionality policy.
 Este erro ocorre quando algum componente do jogo não esteja funcionando corretamente, normalmente quando um botão não tenha funcionalidade ou algum objeto não está responsivo.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/bc1f61dc-faa0-41cb-bd87-55fddeebddde)
 
 
-# Issue found: Violation of Misleading Claims policy.
+## Issue found: Violation of Misleading Claims policy.
 
 Quando algo que estava na descrição não esta na versão final do jogo, tem que descrever precisamente tudo que está no jogo sem acrescentar nada e nem tirar nada.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/5dec28be-9daa-414e-ba6f-d8f37ed53de6)
 
 
-#Issue found: Invalid privacy policy
+## Issue found: Invalid privacy policy
 Erro de politica de privacidade inválida, o link da política de privacidade que atualmente é https://ldttfurb.github.io/site/temoCondicoesUso.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/7f73d2ea-2e60-4ca8-8305-3859de5a9bad)
