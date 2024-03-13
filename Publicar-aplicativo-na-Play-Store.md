@@ -87,13 +87,14 @@ Por fim, clique em **Review release** e em **Start rollout to Production**. Agor
  A playstore testa os jogos antes deles irem para a loja e muitas vezes eles acham rejeitam o aplicativo por causa de algum erro no programa, caso isso ocorra eles mandam pelo e-mail qual erro ocorreu detalhadamente. Alguns erros encontrados:
 
 # Issue found: Violation of Broken Functionality policy.
-Este erro ocorre caso algum componente no jogo não esteja funcionando corretamente, normalmente quando um botão não esteja fazendo nada ou algum objeto não está responsivo.
+Este erro ocorre quando algum componente do jogo não esteja funcionando corretamente, normalmente quando um botão não tenha funcionalidade ou algum objeto não está responsivo.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/bc1f61dc-faa0-41cb-bd87-55fddeebddde)
 
 
 #Issue found: Violation of Misleading Claims policy.
-Ocorre quando eles detectam que alguma coisa mencionada tanto na descrição como nas fotos prévias do jogo na página "Detalhes do App", não estejam na versão final do jogo. Sempre coloque tudo que tem no jogo detalhado, nada mais e nada menos.
+
+Quando algo que estava na descrição não esta na versão final do jogo, tem que descrever precisamente tudo que está no jogo sem acrescentar nada e nem tirar nada.
 
 ![image](https://github.com/LDTTFURB/site/assets/83525918/5dec28be-9daa-414e-ba6f-d8f37ed53de6)
 
