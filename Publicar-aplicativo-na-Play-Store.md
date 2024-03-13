@@ -92,7 +92,7 @@ Este erro ocorre quando algum componente do jogo não esteja funcionando correta
 ![image](https://github.com/LDTTFURB/site/assets/83525918/bc1f61dc-faa0-41cb-bd87-55fddeebddde)
 
 
-#Issue found: Violation of Misleading Claims policy.
+# Issue found: Violation of Misleading Claims policy.
 
 Quando algo que estava na descrição não esta na versão final do jogo, tem que descrever precisamente tudo que está no jogo sem acrescentar nada e nem tirar nada.
 
