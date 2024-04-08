@@ -1,9 +1,8 @@
-# (NOME DA EMPRESA DESENVOLVEDORA DO TESTE)
-
-## (NOME DO SISTEMA A SER TESTADO)
-## Plano de Teste
-## Teste
-## Versão: 1.0.0
+#(NOME DA EMPRESA DESENVOLVEDORA DO TESTE)
+#(NOME DO SISTEMA A SER TESTADO)
+# Plano de Teste
+# Teste
+# Versão: 1.0.0
 
 ## 1 - Introdução
    Identificação, descrição e informações importantes sobre o sistema testado e público ao qual ele se destina.
