@@ -8,7 +8,7 @@
 ### JOGOS PARA SE INSPIRAR:
 
 
-[Human Resource Machine](https://store.steampowered.com/app/375820/Human_Resource_Machine/.html)
+[Human Resource Machine](https://store.steampowered.com/app/375820/Human_Resource_Machine.html)
 
 - <a href="https://store.steampowered.com/app/375820/Human_Resource_Machine/">Human Resource Machine</a> – PC / MOBILE – PAGO
 - <a href="https://hourofcode.com/br/learn">Hour of Code</a> (Jogos com a marcação BLOCOS) – PC – MAIORIA É GRATUITO
