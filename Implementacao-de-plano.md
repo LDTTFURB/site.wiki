@@ -30,10 +30,10 @@
 
 - 2.2. Atividades de Testes
   
--- 2.2.1. Cronograma de Atividades
+   - 2.2.1. Cronograma de Atividades
    Detalhamento sobre datas de cada atividade desenvolvida para o plano.
 
--- 2.2.2. Responsáveis pelas Atividades de testes
+   - 2.2.2. Responsáveis pelas Atividades de testes
    Detalhamento sobre os desenvolvedores e auxiliares pela montagem e execução do plano de testes.
 
 ## 3. Gerenciamento do plano de testes
