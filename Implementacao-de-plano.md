@@ -1,4 +1,4 @@
-# COMO CRIAR UM PLANO DE TESTES
+## COMO CRIAR UM PLANO DE TESTES
 (NOME DA EMPRESA DESENVOLVEDORA DO TESTE)
 
 (NOME DO SISTEMA A SER TESTADO)
@@ -45,8 +45,7 @@ Versão: 1.0.0
 ## 3. Gerenciamento do plano de testes
    Planejamento, design, execução, monitoramento e controle dos testes em um projeto de desenvolvimento de software.
 
-# MATERIAIS PARA LEITURA: 
-
+### MATERIAIS DE LEITURA:
 - [Plano de Teste - Um Mapa Essencial para Teste de Software](https://www.devmedia.com.br/plano-de-teste-um-mapa-essencial-para-teste-de-software/13824)
 - [Exemplo: Plano de Teste](https://www.cin.ufpe.br/~gta/rup-vc/extend.formal_resources/guidances/examples/resources/test_plan_v1.htm)
 - [Plano de Teste de Software: Elaborando um Plano Eficiente de Testes de Software](https://awari.com.br/plano-de-teste-de-software-elaborando-um-plano-eficiente-de-testes-de-software/)
