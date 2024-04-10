@@ -7,33 +7,33 @@
 ## 1 - Introdução
    Identificação, descrição e informações importantes sobre o sistema testado e público ao qual ele se destina.
 
-### 1.2. Objetivos	
+- 1.2. Objetivos	
    Objetivo e finalidades dos testes desenvolvidos (separados por categorias) e do plano de testes como um todo.
 
-### 1.3. Requisitos funcionais	
+- 1.3. Requisitos funcionais	
    Identificação de necessidades que devem ser atendidas pelo software por meio de funções ou serviços.
 
-### 1.4. Requisitos não funcionais	
+- 1.4. Requisitos não funcionais	
    Identificação de problemas de funcionalidades (desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção) do software.
 
-### 1.5. Diagrama de casos de uso	
+- 1.5. Diagrama de casos de uso	
    Identificação detalhada sobre a interação do usuário com o sistema.
 
-### 1.6. Diagrama de atividades	
+- 1.6. Diagrama de atividades	
    Organização de ideias e fluxo de controle de atividades.
 
 ## 2. Plano de teste
    Identificação dos requisitos que serão testados, seguidos pelas técnicas empregadas, critérios de finalização de teste E lista o conjunto de ferramentas utilizadas.
 
-### 2.1. Plano de testes por categoria 
+- 2.1. Plano de testes por categoria 
    Categorias selecionadas para testes.
 
-### 2.2. Atividades de Testes
+- 2.2. Atividades de Testes
   
-#### 2.2.1. Cronograma de Atividades
+-- 2.2.1. Cronograma de Atividades
    Detalhamento sobre datas de cada atividade desenvolvida para o plano.
 
-#### 2.2.2. Responsáveis pelas Atividades de testes
+-- 2.2.2. Responsáveis pelas Atividades de testes
    Detalhamento sobre os desenvolvedores e auxiliares pela montagem e execução do plano de testes.
 
 ## 3. Gerenciamento do plano de testes
