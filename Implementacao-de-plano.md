@@ -10,7 +10,7 @@ Teste
 Versão: 1.0.0
 
 
-## 1 - Introdução
+## 1. Introdução
    Identificação, descrição e informações importantes sobre o sistema testado e público ao qual ele se destina.
 
 - 1.2. Objetivos	
