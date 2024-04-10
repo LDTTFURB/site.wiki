@@ -6,6 +6,10 @@
 - Masahiro Sakurai on Creating Games:<a href="https://www.youtube.com/watch?v=Xz53DEwuAcU">Making Tutorials Feel Natural [Planning & Game Design]</a>
 
 ### JOGOS PARA SE INSPIRAR:
+
+
+[Human Resource Machine](https://store.steampowered.com/app/375820/Human_Resource_Machine/.html)
+
 - <a href="https://store.steampowered.com/app/375820/Human_Resource_Machine/">Human Resource Machine</a> – PC / MOBILE – PAGO
 - <a href="https://hourofcode.com/br/learn">Hour of Code</a> (Jogos com a marcação BLOCOS) – PC – MAIORIA É GRATUITO
 - <a href="https://www.google.com/logos/2017/logo17/logo17.html?hl=en">Jogo do Coelho Google</a> – PC – GRATUITO
